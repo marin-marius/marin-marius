@@ -1,0 +1,3 @@
+This is an archive of deleted repositories you contributed to (optional).
+Their stats are added to the card on top of your live repositories.
+

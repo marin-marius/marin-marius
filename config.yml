@@ -1,0 +1,42 @@
+# =============================================================================
+#  Your profile card: edit this file, then push. That's it.
+#  The card is rebuilt by GitHub Actions on every push and once a day.
+# =============================================================================
+
+# Your GitHub username, used for the stats.
+# Leave it blank and GitHub Actions uses the owner of the repository.
+username: ""
+
+# The title line at the top of the card.
+handle: you@yourname
+
+# Drives the "Uptime" line (your age, updated daily). Format: YYYY-MM-DD
+birthday: 2000-01-01
+
+# Each line is "- Key: value".
+#   * "Group.Sub" keys give the two-part style, e.g. "Languages.Real".
+#   * "{uptime}" is replaced with your live age.
+#   * A bare "-" is an empty spacer row. The card has room for 25 rows next to
+#     the portrait, so swap a spacer for a real line rather than adding more.
+#   * Keep each line short: key + value must fit in about 55 characters.
+#     today.py prints a warning if one is too long.
+info:
+  - OS: Windows 11, Android 14
+  - Uptime: "{uptime}"
+  - Host: Your University / Company
+  - Kernel: Your degree or job title
+  - IDE: VSCode, Vim
+  -
+  - Languages.Programming: Python, JavaScript, C++
+  - Languages.Computer: HTML, CSS, JSON, YAML
+  - Languages.Real: English
+  -
+  - Hobbies.Software: Open source, Linux ricing
+  - Hobbies.Hardware: Keyboards, Raspberry Pi
+
+contact:
+  - Email.Personal: you@example.com
+  - LinkedIn: yourname
+  - Discord: yourname
+  -
+  -
