@@ -8,10 +8,10 @@
 username: ""
 
 # The title line at the top of the card.
-handle: you@yourname
+handle: marin@marius
 
 # Drives the "Uptime" line (your age, updated daily). Format: YYYY-MM-DD
-birthday: 2000-01-01
+birthday: 2007-11-26
 
 # Each line is "- Key: value".
 #   * "Group.Sub" keys give the two-part style, e.g. "Languages.Real".
@@ -21,22 +21,21 @@ birthday: 2000-01-01
 #   * Keep each line short: key + value must fit in about 55 characters.
 #     today.py prints a warning if one is too long.
 info:
-  - OS: Windows 11, Android 14
+  - OS: Ubuntu 26.04
   - Uptime: "{uptime}"
-  - Host: Your University / Company
-  - Kernel: Your degree or job title
-  - IDE: VSCode, Vim
+  - User.Status: Always a beginner at something
+  - Host: UNSTPB (AC, CTI)
+  - Editor: Helix (hx)
   -
-  - Languages.Programming: Python, JavaScript, C++
-  - Languages.Computer: HTML, CSS, JSON, YAML
-  - Languages.Real: English
+  - Languages.Programming: C/C++, Python
+  - Languages.Computer: Markdown, MathJax
+  - Languages.Real: RO (N), EN (C2), FR (B2), DE (WIP)
   -
-  - Hobbies.Software: Open source, Linux ricing
-  - Hobbies.Hardware: Keyboards, Raspberry Pi
+  - Hobbies.Software: Linux, CLI tools, scripting
+  - Hobbies.Games: Minecraft, Tetris, Slay the Spire 2
+  - Hobbies.IRL: Lifting, Languages
 
 contact:
-  - Email.Personal: you@example.com
-  - LinkedIn: yourname
-  - Discord: yourname
-  -
-  -
+  - Email.Personal: mail.mariusmarin@gmail.com
+  - Discord: vanillaplanet
+  - Instagram: _marin_marius
