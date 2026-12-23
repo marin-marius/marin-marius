@@ -4,6 +4,4 @@
 </picture>
 <hr>
 
-### Credits
-
-Design is inspired by [Andrew6rant](https://github.com/Andrew6rant/Andrew6rant), template by [@kunwarfaiq](https://github.com/kunwarfaiq).
+Design inspired by [Andrew6rant](https://github.com/Andrew6rant/Andrew6rant), template by [@kunwarfaiq](https://github.com/kunwarfaiq).
