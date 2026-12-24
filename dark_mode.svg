@@ -46,7 +46,7 @@ text, tspan {white-space: pre;}
 <text x="390" y="30" fill="#c9d1d9">
 <tspan x="390" y="30">marin@marius</tspan> -———————————————————————————————————————————-—-
 <tspan x="390" y="50" class="cc">. </tspan><tspan class="key">OS</tspan>:<tspan class="cc"> ......................................... </tspan><tspan class="value">Ubuntu 26.04</tspan>
-<tspan x="390" y="70" class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc"> ...................... </tspan><tspan class="value">19 years, 0 months, 27 days</tspan>
+<tspan x="390" y="70" class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc"> ...................... </tspan><tspan class="value">19 years, 0 months, 28 days</tspan>
 <tspan x="390" y="90" class="cc">. </tspan><tspan class="key">User</tspan>.<tspan class="key">Status</tspan>:<tspan class="cc"> .............. </tspan><tspan class="value">Always a beginner at something</tspan>
 <tspan x="390" y="110" class="cc">. </tspan><tspan class="key">Host</tspan>:<tspan class="cc"> ................................... </tspan><tspan class="value">UNSTPB (AC, CTI)</tspan>
 <tspan x="390" y="130" class="cc">. </tspan><tspan class="key">Editor</tspan>:<tspan class="cc"> ....................................... </tspan><tspan class="value">Helix (hx)</tspan>
@@ -63,8 +63,8 @@ text, tspan {white-space: pre;}
 <tspan x="390" y="370" class="cc">. </tspan><tspan class="key">Discord</tspan>:<tspan class="cc"> ................................... </tspan><tspan class="value">vanillaplanet</tspan>
 <tspan x="390" y="390" class="cc">. </tspan><tspan class="key">Instagram</tspan>:<tspan class="cc"> ................................. </tspan><tspan class="value">_marin_marius</tspan>
 <tspan x="390" y="430">- GitHub Stats</tspan> -—————————————————————————————————————————-—-
-<tspan x="390" y="450" class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc"> ....... </tspan><tspan class="value">1</tspan> {<tspan class="key">Contributed</tspan>: <tspan class="value">1</tspan>} | <tspan class="key">Stars</tspan>:<tspan class="cc"> ............. </tspan><tspan class="value">0</tspan>
-<tspan x="390" y="470" class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc"> ..................... </tspan><tspan class="value">11</tspan> | <tspan class="key">Followers</tspan>:<tspan class="cc"> ......... </tspan><tspan class="value">0</tspan>
-<tspan x="390" y="490" class="cc">. </tspan><tspan class="key">Lines of Code on GitHub</tspan>:<tspan class="cc"> ......... </tspan><tspan class="value">1,131</tspan> ( <tspan class="addColor">1,227</tspan><tspan class="addColor">++</tspan>, <tspan class="delColor">96</tspan><tspan class="delColor">--</tspan> )
+<tspan x="390" y="450" class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc"> ....... </tspan><tspan class="value">2</tspan> {<tspan class="key">Contributed</tspan>: <tspan class="value">2</tspan>} | <tspan class="key">Stars</tspan>:<tspan class="cc"> ............. </tspan><tspan class="value">0</tspan>
+<tspan x="390" y="470" class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc"> ..................... </tspan><tspan class="value">16</tspan> | <tspan class="key">Followers</tspan>:<tspan class="cc"> ......... </tspan><tspan class="value">0</tspan>
+<tspan x="390" y="490" class="cc">. </tspan><tspan class="key">Lines of Code on GitHub</tspan>:<tspan class="cc"> ........ </tspan><tspan class="value">1,282</tspan> ( <tspan class="addColor">1,407</tspan><tspan class="addColor">++</tspan>, <tspan class="delColor">125</tspan><tspan class="delColor">--</tspan> )
 </text>
 </svg>
